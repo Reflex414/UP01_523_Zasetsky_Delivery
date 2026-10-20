@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="8f9fefaf5990421e9cb109ddea107820" Name="Diagram1">
+        <EntityTypeShape EntityType="DB_Zasetsky_DeliveryModel.category" Width="1.5" PointX="1.5" PointY="8.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="DB_Zasetsky_DeliveryModel.client" Width="1.5" PointX="3.75" PointY="0.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="DB_Zasetsky_DeliveryModel.courier" Width="1.5" PointX="6" PointY="0.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="DB_Zasetsky_DeliveryModel.delivery" Width="1.5" PointX="8.25" PointY="4.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="DB_Zasetsky_DeliveryModel.dish" Width="1.5" PointX="0.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DB_Zasetsky_DeliveryModel.employee" Width="1.5" PointX="3.75" PointY="10.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DB_Zasetsky_DeliveryModel.menu" Width="1.5" PointX="0.75" PointY="5" IsExpanded="true" />
+        <EntityTypeShape EntityType="DB_Zasetsky_DeliveryModel.menu_dish" Width="1.5" PointX="3" PointY="5" IsExpanded="true" />
+        <EntityTypeShape EntityType="DB_Zasetsky_DeliveryModel.order_item" Width="1.5" PointX="11.25" PointY="4.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="DB_Zasetsky_DeliveryModel.order" Width="1.5" PointX="6" PointY="4.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="DB_Zasetsky_DeliveryModel.role" Width="1.5" PointX="1.5" PointY="11.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="DB_Zasetsky_DeliveryModel.sysdiagram" Width="1.5" PointX="8.75" PointY="1.5" IsExpanded="true" />
+        <AssociationConnector Association="DB_Zasetsky_DeliveryModel.FK_dish_category" ManuallyRouted="false" />
+        <AssociationConnector Association="DB_Zasetsky_DeliveryModel.FK_orders_client" ManuallyRouted="false" />
+        <AssociationConnector Association="DB_Zasetsky_DeliveryModel.FK_courier_employee" ManuallyRouted="false" />
+        <AssociationConnector Association="DB_Zasetsky_DeliveryModel.FK_delivery_courier" ManuallyRouted="false" />
+        <AssociationConnector Association="DB_Zasetsky_DeliveryModel.FK_delivery_order" ManuallyRouted="false" />
+        <AssociationConnector Association="DB_Zasetsky_DeliveryModel.FK_menu_dish_dish" ManuallyRouted="false" />
+        <AssociationConnector Association="DB_Zasetsky_DeliveryModel.FK_order_item_dish" ManuallyRouted="false" />
+        <AssociationConnector Association="DB_Zasetsky_DeliveryModel.FK_employee_role" ManuallyRouted="false" />
+        <AssociationConnector Association="DB_Zasetsky_DeliveryModel.FK_orders_employee" ManuallyRouted="false" />
+        <AssociationConnector Association="DB_Zasetsky_DeliveryModel.FK_menu_dish_menu" ManuallyRouted="false" />
+        <AssociationConnector Association="DB_Zasetsky_DeliveryModel.FK_orders_menu" ManuallyRouted="false" />
+        <AssociationConnector Association="DB_Zasetsky_DeliveryModel.FK_order_item_order" ManuallyRouted="false" />
+        <AssociationConnector Association="DB_Zasetsky_DeliveryModel.FK_client_role" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

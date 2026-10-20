@@ -1,0 +1,27 @@
+﻿<Page x:Class="UP01_523_Zasetsky_Delivery.Pages.ChangePassPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Смена пароля" Background="{StaticResource BgColor}">
+
+    <Grid VerticalAlignment="Center" HorizontalAlignment="Center" Width="400">
+        <StackPanel>
+            <TextBlock Text="Смена пароля" FontSize="24" FontWeight="Bold" HorizontalAlignment="Center" Margin="0,0,0,20" Foreground="{StaticResource SecondaryColor}"/>
+
+            <TextBlock Text="Логин"/>
+            <TextBox x:Name="TbLogin" Height="35" Margin="0,0,0,10"/>
+
+            <TextBlock Text="Текущий пароль"/>
+            <PasswordBox x:Name="CurrentPasswordBox" Height="35" Margin="0,0,0,10"/>
+
+            <TextBlock Text="Новый пароль"/>
+            <PasswordBox x:Name="NewPasswordBox" Height="35" Margin="0,0,0,10"/>
+
+            <TextBlock Text="Подтвердите новый пароль"/>
+            <PasswordBox x:Name="ConfirmPasswordBox" Height="35" Margin="0,0,0,20"/>
+
+            <Button x:Name="BtnSavePass" Content="Сменить пароль" Height="40" Click="BtnSavePass_Click" Margin="0,0,0,10"/>
+            
+            <Button Content="Вернуться назад" Background="Transparent" Foreground="{StaticResource PrimaryColor}" Click="BtnBack_Click" BorderThickness="0" Cursor="Hand" HorizontalAlignment="Center" FontSize="14"/>
+        </StackPanel>
+    </Grid>
+</Page>

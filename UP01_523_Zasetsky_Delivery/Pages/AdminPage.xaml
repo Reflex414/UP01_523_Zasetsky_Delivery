@@ -1,0 +1,24 @@
+﻿<Page x:Class="UP01_523_Zasetsky_Delivery.Pages.AdminPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Панель администратора" Background="{DynamicResource BgColor}">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="Панель управления администратора" FontSize="24" FontWeight="Bold" HorizontalAlignment="Center" Margin="0,20,0,20" Foreground="{DynamicResource SecondaryColor}"/>
+
+        <UniformGrid Grid.Row="1" Columns="2" Rows="2" Margin="50" HorizontalAlignment="Center" VerticalAlignment="Center" Width="500" Height="250">
+            <Button x:Name="BtnTab1" Content="Управление&#x0a;клиентами" Margin="10" Height="80" Click="BtnTab1_Click" FontSize="16" FontWeight="SemiBold"/>
+            <Button x:Name="BtnTab2" Content="Управление&#x0a;меню и блюдами" Margin="10" Height="80" Click="BtnTab2_Click" FontSize="16" FontWeight="SemiBold"/>
+            <Button x:Name="BtnTab3" Content="Управление&#x0a;заказами" Margin="10" Height="80" Click="BtnTab3_Click" FontSize="16" FontWeight="SemiBold"/>
+            <Button x:Name="BtnTab4" Content="Статистика&#x0a;и отчеты" Margin="10" Height="80" Click="BtnTab4_Click" FontSize="16" FontWeight="SemiBold"/>
+        </UniformGrid>
+
+        <Button Content="Сменить пароль" Background="Transparent" Foreground="{DynamicResource PrimaryColor}" HorizontalAlignment="Left" VerticalAlignment="Bottom" Margin="20,0,0,20" BorderThickness="0" Click="BtnChangePass_Click" Cursor="Hand"/>
+        <Button Content="Выйти из аккаунта" Background="Transparent" Foreground="Red" HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="0,0,20,20" BorderThickness="0" Click="BtnExit_Click" Cursor="Hand"/>
+    </Grid>
+</Page>

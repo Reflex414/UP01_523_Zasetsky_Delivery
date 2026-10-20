@@ -1,0 +1,23 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <!-- Основной цвет (кнопки) - Бирюзовый -->
+    <SolidColorBrush x:Key="PrimaryColor" Color="#0198AF" />
+
+    <!-- Вторичный цвет (заголовки) - Мятный из палитры (чтобы было видно на темном) -->
+    <SolidColorBrush x:Key="SecondaryColor" Color="#4dccc5" />
+
+    <!-- Фон - Тёмно-синий из палитры -->
+    <SolidColorBrush x:Key="BgColor" Color="#193D57" />
+
+    <!-- Панели - Тёмно-зелёный из палитры -->
+    <SolidColorBrush x:Key="PanelColor" Color="#256569" />
+
+    <!-- Текст - Белый -->
+    <SolidColorBrush x:Key="TextColor" Color="#FFFFFF" />
+
+    <!-- Поля ввода - темные, чтобы не резали глаз -->
+    <SolidColorBrush x:Key="InputBgColor" Color="#1A1A1A" />
+    <SolidColorBrush x:Key="InputBorderColor" Color="#9197A3" />
+
+    <FontFamily x:Key="MainFont">Open Sans, Arial, sans-serif</FontFamily>
+</ResourceDictionary>
